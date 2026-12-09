@@ -9,3 +9,7 @@ percentage = total / 300 * 100
 
 print("Total Marks:", total)
 print("Percentage:", percentage)
+if percentage >= 50:
+    print("Result: Pass")
+else:
+    print("Result: Fail")
