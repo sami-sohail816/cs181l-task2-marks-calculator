@@ -12,3 +12,7 @@ Run python marks.py in the terminal.
 ## Course
 
 CS 181L - Lab 11
+## Remote Update
+
+This project now includes a pass or fail result
+based on the student's percentage.
